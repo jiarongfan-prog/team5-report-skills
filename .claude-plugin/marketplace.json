@@ -1,0 +1,13 @@
+{
+  "name": "team5-report-skills",
+  "owner": {
+    "name": "ECE1513 Team 5"
+  },
+  "plugins": [
+    {
+      "name": "ece1513-report-style",
+      "source": "./plugins/ece1513-report-style",
+      "description": "Style rules for the ECE1513 Team 5 water pump report"
+    }
+  ]
+}
